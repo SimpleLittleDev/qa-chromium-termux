@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Chromium Termux"
+  short_description: "QA web testing with Chromium on Termux"
+  default_prompt: "Use $qa-chromium-termux to run a production-minded QA pass on this web app in Termux."
